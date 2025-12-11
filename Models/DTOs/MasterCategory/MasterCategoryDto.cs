@@ -1,0 +1,10 @@
+namespace StarterPackAPIV2.Models.DTOs;
+
+public class MasterCategoryDto
+{
+    public Guid Id { get; set; }
+    public string Code { get; set; } = string.Empty;
+    public string Name { get; set; } = string.Empty;
+    public string? Description { get; set; }
+    public bool Status { get; set; }
+}
